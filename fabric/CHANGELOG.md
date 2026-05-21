@@ -1,5 +1,46 @@
 # Changelog
 
+## 1.7.0
+
+### Summary
+
+This update improves the template screen with a larger layout, better group navigation, an integrated recipe preview, selection shortcuts, and several UI polish improvements.
+
+### Added
+
+- Added a larger template screen layout
+- Added an integrated recipe preview panel directly inside the template screen
+- Added a larger and more readable recipe preview
+- Added a small information button explaining template shortcuts
+- Added `Ctrl + A` support to select all visible templates
+- Added `Delete` / `Suppr` support to delete the current template selection
+- Added a visible counter for templates and selected templates
+
+### Changed
+
+- Changed the group selector from a cycling button to a dropdown-style selector
+- Changed the default opening group to **Ungrouped**
+- Changed the template screen so the active group is now preserved when returning from Rename, Group, or Group Options screens
+- Changed the recipe preview so it is now part of the main UI instead of floating outside the screen
+
+### Improved
+
+- Improved the placement of the search bar and group selector
+- Improved bottom button alignment by centering the action buttons
+- Improved template row readability with taller rows
+- Improved template icon and text alignment inside the list
+- Improved the group dropdown rendering and readability
+- Improved the `no templates found` message placement
+- Improved shortcut help readability
+
+### Notes
+
+- `Ctrl + Click` still toggles multi-selection
+- `Ctrl + A` selects all currently visible templates
+- `Delete` / `Suppr` opens the delete confirmation for the current selection
+- Double-click still loads a single template as before
+- The regular delete button remains available for players who do not want to use keyboard shortcuts
+
 ## 1.6.0
 
 ### Summary
