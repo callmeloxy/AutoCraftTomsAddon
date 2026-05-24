@@ -1,5 +1,39 @@
 # Changelog
 
+## 1.7.1
+
+### Summary
+
+This update improves the group dropdown and sorting behavior in the template screen.
+
+### Fixed
+
+- Fixed the group dropdown scrolling behavior when many groups are available
+- Fixed the template list scrolling behind the group dropdown while the dropdown is open
+- Fixed numeric sorting for groups and templates
+
+### Added
+
+- Added internal scrolling to the group dropdown
+
+### Improved
+
+- Improved group sorting with natural order:
+  - `1`
+  - `2`
+  - `3`
+  - `10`
+  - `11`
+- Improved template sorting with natural order, so names like `Coffre (2)` now appear before `Coffre (16)`
+- Improved custom group ordering so groups stay sorted cleanly after `All` and `Ungrouped`
+- Preserved the existing 1.7.0 template screen layout and behavior
+
+### Notes
+
+- This is a polish update for the 1.7.x template screen
+- No template data format changes were made
+- Existing groups and templates remain compatible
+
 ## 1.7.0
 
 ### Summary
