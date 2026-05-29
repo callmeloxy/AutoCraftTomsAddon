@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.7.2
+
+### Summary
+
+This hotfix improves template loading reliability when a saved template cannot be fully loaded due to missing materials.
+
+### Fixed
+
+- Fixed an issue where loading a template with missing materials could leave a partially filled crafting grid
+- Fixed failed template loads so they now properly roll back instead of keeping incomplete ingredients in the grid
+- Fixed template loading behavior by relying on Tom’s Storage’s native fill logic instead of unstable custom material prechecks
+
+### Improved
+
+- Improved template loading reliability with Tom’s Storage
+- Improved failure handling when a template cannot be loaded completely
+- Improved consistency between the failure message and the actual crafting grid state
+
+### Notes
+
+- If enough materials are available, the template loads normally
+- If not enough materials are available, the template fails cleanly and does not leave a partial grid
+- This update does not change saved template data
+
 ## 1.7.1
 
 ### Summary
