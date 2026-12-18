@@ -1,5 +1,33 @@
 # Changelog
 
+## 1.7.3
+
+### Summary
+
+Small UI polish update improving saved template group navigation and sorting.
+
+### Fixed
+
+- Fixed the saved template group dropdown not scrolling when many groups were available
+
+- Fixed mouse wheel scrolling affecting the template list behind the group dropdown while the dropdown was open
+
+- Fixed group and template ordering using basic alphabetical sorting instead of natural alphabetical and numerical sorting
+
+### Improved
+
+- Improved saved template group dropdown usability with a limited visible height and internal scrolling
+
+- Improved group and template sorting so numbered names are ordered correctly, such as `Group 1`, `Group 2`, and `Group 10`
+
+- Improved template screen behavior by remembering the last selected group during the current session
+
+### Notes
+
+- The last selected group is only remembered temporarily during the session
+
+- The selected group is not saved permanently and resets after restarting or changing session
+
 ## 1.7.2
 
 ### Summary
